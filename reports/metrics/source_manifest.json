@@ -1,0 +1,26 @@
+{
+  "train.csv": {
+    "path": "data/raw/train.csv",
+    "bytes": 37452308,
+    "sha256": "4340f583f1ec96d823ab1309066cfd122c631332105532c5c6fa24a899777e3f",
+    "matches_discovery_hash": true
+  },
+  "test.csv": {
+    "path": "data/raw/test.csv",
+    "bytes": 2575090,
+    "sha256": "20feddbd9c7821e5388270b600efc329035f2d63f6c2e03a52330d8d3f17f458",
+    "matches_discovery_hash": true
+  },
+  "meal_info.csv": {
+    "path": "data/raw/meal_info.csv",
+    "bytes": 1096,
+    "sha256": "9d8045af391c492f531c928d7f3d58581c80d0594776d1f4e53c8b29bbff8f75",
+    "matches_discovery_hash": true
+  },
+  "fulfilment_center_info.csv": {
+    "path": "data/raw/fulfilment_center_info.csv",
+    "bytes": 1661,
+    "sha256": "c874f74fa392b2c4dd24a167f32a5bee68a444b8bf151acf295cd5d66aa0517f",
+    "matches_discovery_hash": true
+  }
+}

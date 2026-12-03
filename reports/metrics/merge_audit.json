@@ -1,0 +1,20 @@
+{
+  "before": {
+    "rows": 456548,
+    "total_orders": 119557485
+  },
+  "meal_dimension_duplicate_keys": 0,
+  "center_dimension_duplicate_keys": 0,
+  "unmatched_meal_rows": 0,
+  "unmatched_center_rows": 0,
+  "after_meal_merge": {
+    "rows": 456548,
+    "total_orders": 119557485
+  },
+  "after_center_merge": {
+    "rows": 456548,
+    "total_orders": 119557485
+  },
+  "preserved_row_count": true,
+  "preserved_total_orders": true
+}

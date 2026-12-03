@@ -1,0 +1,15 @@
+{
+  "total_orders": 119557485,
+  "average_weekly_demand": 824534.3793103448,
+  "total_estimated_revenue": 31922771040.11,
+  "average_discount_percent": 5.719500266215987,
+  "observations_with_any_promotion_percent": 14.822975897386472,
+  "historical_rows": 456548,
+  "historical_weeks": 145,
+  "centers": 77,
+  "meals": 51,
+  "discount_valid_rows": 456548,
+  "revenue_formula": "checkout_price * num_orders",
+  "discount_formula": "(base_price - checkout_price) / base_price * 100",
+  "average_discount_weighting": "observation-weighted"
+}

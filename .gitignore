@@ -1,0 +1,54 @@
+# Original inputs and the course-provided handout stay local.
+/data/
+/المشروع النهائي.pdf
+/private/
+
+# Row-level forecast and validation artifacts stay local.
+/reports/test_predictions.csv
+/reports/tables/validation_predictions.csv
+
+# Local archive names remain excluded if restored to their former paths.
+/docs/discussion_questions_ar.md
+/docs/presentation_script_ar.md
+/docs/implementation_plan.md
+/docs/ambiguities.md
+/docs/presentation_validation.md
+/reports/presentation/food_demand_analysis_final_v2.pptx
+/scripts/build_presentation.mjs
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated temporary files
+tmp/
+.pptx-build/
+.chart-data-*/
+/reports/presentation/previews/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.bak
+*.local
+/backups/
+
+# Keep these original screenshots locally. Their UI includes personal paths.
+/docs/evidence/01-skills-discovery.jpg
+/docs/evidence/05-promotion-skill-unrelated.jpg
+# This supplied image duplicates Instructions discovery; it is not Find Skills proof.
+/docs/evidence/03-find-skills.jpg
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+

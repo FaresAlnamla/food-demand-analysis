@@ -1,0 +1,22 @@
+{
+  "total_orders": 119557485,
+  "average_weekly_demand": 824534.3793103448,
+  "meal_pareto_count": 22,
+  "baseline_mae": 110.0152341488681,
+  "selected_model": "HistGradientBoosting",
+  "selected_model_mae": 68.07592699795862,
+  "figures_created": [
+    "01_weekly_demand.png",
+    "02_category_performance.png",
+    "03_meal_pareto.png",
+    "04_center_performance.png",
+    "05_promotion_comparison.png",
+    "06_discount_vs_demand.png",
+    "07_demand_variability.png",
+    "08_center_type_normalized.png",
+    "09_weekly_demand_rolling.png",
+    "10_weekly_autocorrelation.png",
+    "11_relative_52_week_demand.png"
+  ],
+  "test_prediction_rows": 32573
+}

@@ -1,0 +1,323 @@
+{
+  "train.csv": {
+    "rows": 456548,
+    "columns": 11,
+    "column_names": [
+      "id",
+      "week",
+      "week_start",
+      "week_end",
+      "center_id",
+      "meal_id",
+      "checkout_price",
+      "base_price",
+      "emailer_for_promotion",
+      "homepage_featured",
+      "num_orders"
+    ],
+    "dtypes": {
+      "id": "int64",
+      "week": "int64",
+      "week_start": "object",
+      "week_end": "object",
+      "center_id": "int64",
+      "meal_id": "int64",
+      "checkout_price": "float64",
+      "base_price": "float64",
+      "emailer_for_promotion": "int64",
+      "homepage_featured": "int64",
+      "num_orders": "int64"
+    },
+    "missing_values": {
+      "id": 0,
+      "week": 0,
+      "week_start": 0,
+      "week_end": 0,
+      "center_id": 0,
+      "meal_id": 0,
+      "checkout_price": 0,
+      "base_price": 0,
+      "emailer_for_promotion": 0,
+      "homepage_featured": 0,
+      "num_orders": 0
+    },
+    "duplicate_rows": 0,
+    "numeric_summary": {
+      "id": {
+        "min": 1000000.0,
+        "q1": 1124998.75,
+        "median": 1250183.5,
+        "mean": 1250096.3056327046,
+        "q3": 1375140.25,
+        "max": 1499999.0
+      },
+      "week": {
+        "min": 1.0,
+        "q1": 39.0,
+        "median": 76.0,
+        "mean": 74.76877130115562,
+        "q3": 111.0,
+        "max": 145.0
+      },
+      "center_id": {
+        "min": 10.0,
+        "q1": 43.0,
+        "median": 76.0,
+        "mean": 82.10579610468122,
+        "q3": 110.0,
+        "max": 186.0
+      },
+      "meal_id": {
+        "min": 1062.0,
+        "q1": 1558.0,
+        "median": 1993.0,
+        "mean": 2024.3374584928638,
+        "q3": 2539.0,
+        "max": 2956.0
+      },
+      "checkout_price": {
+        "min": 2.97,
+        "q1": 228.95,
+        "median": 296.82,
+        "mean": 332.2389325547368,
+        "q3": 445.23,
+        "max": 866.27
+      },
+      "base_price": {
+        "min": 55.35,
+        "q1": 243.5,
+        "median": 310.46,
+        "mean": 354.15662745209704,
+        "q3": 458.87,
+        "max": 866.27
+      },
+      "emailer_for_promotion": {
+        "min": 0.0,
+        "q1": 0.0,
+        "median": 0.0,
+        "mean": 0.08115247465764827,
+        "q3": 0.0,
+        "max": 1.0
+      },
+      "homepage_featured": {
+        "min": 0.0,
+        "q1": 0.0,
+        "median": 0.0,
+        "mean": 0.10919990888143197,
+        "q3": 0.0,
+        "max": 1.0
+      },
+      "num_orders": {
+        "min": 13.0,
+        "q1": 54.0,
+        "median": 136.0,
+        "mean": 261.8727603669275,
+        "q3": 324.0,
+        "max": 24299.0
+      }
+    }
+  },
+  "test.csv": {
+    "rows": 32573,
+    "columns": 10,
+    "column_names": [
+      "id",
+      "week",
+      "week_start",
+      "week_end",
+      "center_id",
+      "meal_id",
+      "checkout_price",
+      "base_price",
+      "emailer_for_promotion",
+      "homepage_featured"
+    ],
+    "dtypes": {
+      "id": "int64",
+      "week": "int64",
+      "week_start": "object",
+      "week_end": "object",
+      "center_id": "int64",
+      "meal_id": "int64",
+      "checkout_price": "float64",
+      "base_price": "float64",
+      "emailer_for_promotion": "int64",
+      "homepage_featured": "int64"
+    },
+    "missing_values": {
+      "id": 0,
+      "week": 0,
+      "week_start": 0,
+      "week_end": 0,
+      "center_id": 0,
+      "meal_id": 0,
+      "checkout_price": 0,
+      "base_price": 0,
+      "emailer_for_promotion": 0,
+      "homepage_featured": 0
+    },
+    "duplicate_rows": 0,
+    "numeric_summary": {
+      "id": {
+        "min": 1000085.0,
+        "q1": 1123969.0,
+        "median": 1247296.0,
+        "mean": 1248475.8382095601,
+        "q3": 1372971.0,
+        "max": 1499996.0
+      },
+      "week": {
+        "min": 146.0,
+        "q1": 148.0,
+        "median": 150.0,
+        "mean": 150.47781905258958,
+        "q3": 153.0,
+        "max": 155.0
+      },
+      "center_id": {
+        "min": 10.0,
+        "q1": 43.0,
+        "median": 76.0,
+        "mean": 81.90172842538298,
+        "q3": 110.0,
+        "max": 186.0
+      },
+      "meal_id": {
+        "min": 1062.0,
+        "q1": 1558.0,
+        "median": 1993.0,
+        "mean": 2032.0679090043902,
+        "q3": 2569.0,
+        "max": 2956.0
+      },
+      "checkout_price": {
+        "min": 67.9,
+        "q1": 214.43,
+        "median": 320.13,
+        "mean": 341.85443956651216,
+        "q3": 446.23,
+        "max": 1113.62
+      },
+      "base_price": {
+        "min": 89.24,
+        "q1": 243.5,
+        "median": 321.13,
+        "mean": 356.4936149571731,
+        "q3": 455.93,
+        "max": 1112.62
+      },
+      "emailer_for_promotion": {
+        "min": 0.0,
+        "q1": 0.0,
+        "median": 0.0,
+        "mean": 0.06643539127498235,
+        "q3": 0.0,
+        "max": 1.0
+      },
+      "homepage_featured": {
+        "min": 0.0,
+        "q1": 0.0,
+        "median": 0.0,
+        "mean": 0.08135572406594418,
+        "q3": 0.0,
+        "max": 1.0
+      }
+    }
+  },
+  "meal_info.csv": {
+    "rows": 51,
+    "columns": 3,
+    "column_names": [
+      "meal_id",
+      "category",
+      "cuisine"
+    ],
+    "dtypes": {
+      "meal_id": "int64",
+      "category": "object",
+      "cuisine": "object"
+    },
+    "missing_values": {
+      "meal_id": 0,
+      "category": 0,
+      "cuisine": 0
+    },
+    "duplicate_rows": 0,
+    "numeric_summary": {
+      "meal_id": {
+        "min": 1062.0,
+        "q1": 1550.5,
+        "median": 1971.0,
+        "mean": 2013.921568627451,
+        "q3": 2516.5,
+        "max": 2956.0
+      }
+    }
+  },
+  "fulfilment_center_info.csv": {
+    "rows": 77,
+    "columns": 5,
+    "column_names": [
+      "center_id",
+      "city_code",
+      "region_code",
+      "center_type",
+      "op_area"
+    ],
+    "dtypes": {
+      "center_id": "int64",
+      "city_code": "int64",
+      "region_code": "int64",
+      "center_type": "object",
+      "op_area": "float64"
+    },
+    "missing_values": {
+      "center_id": 0,
+      "city_code": 0,
+      "region_code": 0,
+      "center_type": 0,
+      "op_area": 0
+    },
+    "duplicate_rows": 0,
+    "numeric_summary": {
+      "center_id": {
+        "min": 10.0,
+        "q1": 50.0,
+        "median": 77.0,
+        "mean": 83.14285714285714,
+        "q3": 110.0,
+        "max": 186.0
+      },
+      "city_code": {
+        "min": 456.0,
+        "q1": 553.0,
+        "median": 596.0,
+        "mean": 600.6623376623377,
+        "q3": 651.0,
+        "max": 713.0
+      },
+      "region_code": {
+        "min": 23.0,
+        "q1": 34.0,
+        "median": 56.0,
+        "mean": 56.493506493506494,
+        "q3": 77.0,
+        "max": 93.0
+      },
+      "op_area": {
+        "min": 0.9,
+        "q1": 3.5,
+        "median": 3.9,
+        "mean": 3.985714285714286,
+        "q3": 4.4,
+        "max": 7.0
+      }
+    }
+  },
+  "unique_train_ids": 456548,
+  "unique_test_ids": 32573,
+  "historical_week_min": 1,
+  "historical_week_max": 145,
+  "test_week_min": 146,
+  "test_week_max": 155
+}

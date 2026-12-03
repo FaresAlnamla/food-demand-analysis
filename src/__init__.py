@@ -1,0 +1,2 @@
+"""Food demand analysis package."""
+

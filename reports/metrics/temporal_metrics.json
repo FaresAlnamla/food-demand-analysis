@@ -1,0 +1,137 @@
+{
+  "observed_weeks": 145,
+  "unobserved_weeks": 0,
+  "mean_weekly_orders": 824534.3793103448,
+  "observations_per_week_min": 2786,
+  "observations_per_week_max": 3359,
+  "active_centers_min": 76,
+  "active_centers_max": 77,
+  "observed_meals_min": 45,
+  "observed_meals_max": 51,
+  "linear_slope_orders_per_week": 323.93807274444816,
+  "first_13_week_mean_orders": 801774.9230769231,
+  "last_13_week_mean_orders": 772926.2307692308,
+  "last_vs_first_13_week_change_percent": -3.5981035920880977,
+  "first_13_week_cv": 0.18690134124153507,
+  "last_13_week_cv": 0.10049900967969064,
+  "flagged_wow_weeks": [
+    5,
+    48,
+    49,
+    52,
+    54,
+    60,
+    62,
+    63,
+    100
+  ],
+  "major_week_context": [
+    {
+      "week": 48,
+      "orders": 1303457,
+      "wow_percent": 61.26524708976838,
+      "matched_wow_percent": 60.804144331049564,
+      "observed_pairs": 3130,
+      "prior_observed_pairs": 3055.0,
+      "active_centers": 77,
+      "observed_meals": 48,
+      "promo_share_percent": 18.402555910543132,
+      "prior_promo_share_percent": 19.901800327332243,
+      "median_checkout": 291.03,
+      "prior_median_checkout": 290.03,
+      "next_four_week_mean_orders": 899401.25,
+      "previous_four_week_mean_orders": 847667.75
+    },
+    {
+      "week": 62,
+      "orders": 380065,
+      "wow_percent": -55.81179042093698,
+      "matched_wow_percent": -54.50705872565557,
+      "observed_pairs": 2890,
+      "prior_observed_pairs": 3188.0,
+      "active_centers": 77,
+      "observed_meals": 51,
+      "promo_share_percent": 12.629757785467127,
+      "prior_promo_share_percent": 13.174404015056462,
+      "median_checkout": 291.06,
+      "prior_median_checkout": 292.485,
+      "next_four_week_mean_orders": 787883.75,
+      "previous_four_week_mean_orders": 900697.5
+    },
+    {
+      "week": 63,
+      "orders": 812075,
+      "wow_percent": 113.66739899753989,
+      "matched_wow_percent": 107.93751763271781,
+      "observed_pairs": 3153,
+      "prior_observed_pairs": 2890.0,
+      "active_centers": 77,
+      "observed_meals": 51,
+      "promo_share_percent": 19.72724389470346,
+      "prior_promo_share_percent": 12.629757785467127,
+      "median_checkout": 291.0,
+      "prior_median_checkout": 291.06,
+      "next_four_week_mean_orders": 773935.25,
+      "previous_four_week_mean_orders": 787102.5
+    }
+  ],
+  "wow_change_in_levels_spearman": {
+    "observations": 0.4351902411178245,
+    "promo_share_percent": 0.4395104895104895,
+    "median_checkout": -0.18219583558720212,
+    "median_discount_percent": 0.2767160908831444,
+    "active_centers": -0.007087814839753959,
+    "observed_meals": 0.027875852923911284
+  },
+  "seasonality": {
+    "observed_52_week_equivalents": 2.7884615384615383,
+    "complete_52_week_blocks": 2,
+    "detrended_acf_lag_1": 0.2583372919534636,
+    "detrended_acf_lag_52": 0.10605678366940069,
+    "detrended_profile_comparisons": [
+      {
+        "earlier_block": 1,
+        "later_block": 2,
+        "paired_positions": 52,
+        "detrended_profile_correlation": 0.17737628962250118
+      },
+      {
+        "earlier_block": 2,
+        "later_block": 3,
+        "paired_positions": 41,
+        "detrended_profile_correlation": 0.20991563292488225
+      },
+      {
+        "earlier_block": 1,
+        "later_block": 3,
+        "paired_positions": 41,
+        "detrended_profile_correlation": 0.4037605214912499
+      }
+    ],
+    "frequency_full_2_to_52": {
+      "peak_period_weeks": 3.815789473684211,
+      "peak_share_of_band_power": 0.08061057651650787
+    },
+    "frequency_first_half_2_to_26": {
+      "peak_period_weeks": 3.789473684210526,
+      "peak_share_of_band_power": 0.12897175041786021
+    },
+    "frequency_second_half_2_to_26": {
+      "peak_period_weeks": 7.300000000000001,
+      "peak_share_of_band_power": 0.11380684619708656
+    }
+  },
+  "relative_52_week": {
+    "comparisons": 93,
+    "median_all_change_percent": 6.568437704102727,
+    "median_matched_change_percent": 0.5210871660624964,
+    "median_matched_share_of_current_pairs": 0.9037580201649863
+  },
+  "week_metadata": {
+    "date_like_fields_present": true,
+    "labeled_weeks": 155,
+    "date_like_labels_follow_week_index": true,
+    "calendar_mapping_verified": false,
+    "authoritative_index": "integer week"
+  }
+}
