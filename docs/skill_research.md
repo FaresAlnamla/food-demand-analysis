@@ -30,3 +30,9 @@ Research reviewed: 2026-12-03.
 
 The custom files encode this project’s methods. The [VS Code skill reference](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) and [instructions reference](https://code.visualstudio.com/docs/agents/reference/custom-instructions-reference) were used to check directory layout, metadata and path rules. The operator reported that the in-app search returned Marketing Intelligence & Optimization (MCP server) and Credit Risk Data Analysis Pipeline (Skill). Neither matched the project closely enough to install. See the [manual verification log](copilot_manual_test.md) for the screenshot limitation and actual session results.
 
+## Ready-made skill adopted for weekly demand
+
+[CSV Workbench](../.github/skills/csv-workbench/SKILL.md) was imported from [OpenAI Agents SDK examples](https://github.com/openai/openai-agents-python/tree/0793a8ce916377ad80f47f9819ee99bc86676aaa/examples/tools/skills/csv-workbench) under the [upstream MIT license](../.github/skills/csv-workbench/LICENSE). The adaptation keeps the schema-first aggregation workflow, replaces the sandbox path and examples with the published weekly demand table, and limits this skill to that aggregate.
+
+The playbook found zero missing required cells and zero duplicate week keys. It reproduced 119,557,485 orders across 145 weeks, a mean of 824,534.38 orders per week, a peak of 1,303,457 in week 48 and a low of 380,065 in week 62. The external skill supplements the two original project skills. It was adopted after the original raw-data cleaning and validation. The Python pipeline already uses schema checks, missingness checks and unique keys. This example independently checks the published table and its headline totals. VS Code discovery and invocation evidence is pending. [Verification record](copilot_manual_test.md#ready-made-csv-workbench)
+

@@ -617,8 +617,8 @@ export async function buildSlides(deck, root, o) {
 
   // 20 — Skills as analytical procedures
   {
-    const slide = page(deck, groups.engineering, "مهارتان تعيدان استخدام إجراءات التحليل",
-      "المهارة تثبت خطوات المراجعة عند الطلب المناسب");
+    const slide = page(deck, groups.engineering, "مهارتان مخصصتان ومهارة جاهزة",
+      "إجراءات متخصصة للتحليل ومهارة جاهزة لتلخيص الطلب الأسبوعي");
     const descriptions = [
       { left: 661, title: "مقارنة العروض", file: "promotion-effectiveness-analysis/SKILL.md",
         lines: ["طابق المركز والوجبة.", "احسب الفرق والأثر وفاصل الثقة.", "فسّر حدود الارتباط والتداخل."] },
@@ -627,13 +627,22 @@ export async function buildSlides(deck, root, o) {
     ];
     for (const [index, skill] of descriptions.entries()) {
       const x = skill.left, color = index ? C.ink : C.white;
-      panel(slide, x, 205, 555, 400, index ? C.pale : C.dark);
-      heading(slide, skill.title, x + 20, 232, 515, { color, size: 27 });
-      text(slide, skill.file, x + 20, 292, 515, 47,
+      panel(slide, x, 205, 555, 289, index ? C.pale : C.dark);
+      heading(slide, skill.title, x + 20, 223, 515, { color, size: 27 });
+      text(slide, skill.file, x + 20, 267, 515, 47,
         { size: 16, color: index ? C.teal : C.mint, align: "left" });
       skill.lines.forEach((line, i) =>
-        text(slide, line, x + 22, 370 + 63 * i, 511, 44, { size: 19, color }));
+        text(slide, line, x + 22, 321 + 45 * i, 511, 44, { size: 19, color }));
     }
+    panel(slide, 64, 513, 1152, 112, C.white);
+    rect(slide, 1212, 513, 4, 112, C.teal);
+    heading(slide, "مهارة جاهزة لفحص الجدول الأسبوعي", 391, 523, 803, { size: 22, h: 35 });
+    text(slide, "CSV Workbench · OpenAI", 85, 530, 310, 32,
+      { size: 17, color: C.teal, bold: true, align: "left" });
+    text(slide, "تفحص أعمدة الجدول الأسبوعي المجمّع وتلخّص عدد الأسابيع وإجمالي الطلبات.",
+      85, 560, 1108, 32, { size: 17 });
+    text(slide, "أعاد المثال المحلي إجمالي التقرير؛ التحقق من الاستدعاء داخل Copilot قيد التوثيق.",
+      85, 592, 1108, 29, { size: 15, color: C.muted });
   }
 
   // 21 — Instructions, skills and execution

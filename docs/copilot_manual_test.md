@@ -18,3 +18,10 @@ The operator reported running these checks in VS Code using the GitHub Copilot h
 
 - Capture the expanded promotion-unrelated steps and actual `AGENTS.md` request context before upgrading their status. If screenshot-level proof is required, also capture the Find Skills results, relevant invocation events, and both scoped rule reads.
 - Screenshots 01 and 05 contain personal filesystem paths. Screenshot 03 duplicates screenshot 02. The originals remain in the local archive. The Arabic deck uses only public-safe evidence.
+
+## Ready-made CSV Workbench
+
+- Workspace installation confirmed at [CSV Workbench](../.github/skills/csv-workbench/SKILL.md). The project uses its aggregate weekly demand table for this skill.
+- Local workflow verified against the published aggregate. The required columns are present, with zero missing required cells and zero duplicate week keys. The playbook reproduced 145 weeks, 119,557,485 orders and 824,534.38 orders per week. Week 48 was highest at 1,303,457. Week 62 was lowest at 380,065.
+- VS Code discovery, direct invocation and automatic routing are pending. Both Windows UI control entry points failed to start at submission, and the Copilot CLI shim reported that the CLI was not installed. No new Copilot screenshot or execution trace was obtained.
+- [Prompts and success criteria](skill_tests.md#ready-made-csv-workbench-checks)

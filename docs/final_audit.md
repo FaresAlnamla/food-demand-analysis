@@ -92,3 +92,7 @@ The selected configuration refit through week 145 and produced **32,573** recurs
 1. Obtain the complete execution trace for the unrelated promotion prompt and evidence of `AGENTS.md` inclusion on a real request. Capture a genuine Find Skills result and visible invocation or rule-read events if the instructor requires screenshot-level proof. [Actual manual test record](copilot_manual_test.md)
 2. Deliver the classroom presentation.
 3. Submit the [public repository URL](https://github.com/FaresAlnamla/food-demand-analysis) through the university’s submission channel.
+
+### Ready-made skill follow-up
+
+[CSV Workbench](../.github/skills/csv-workbench/SKILL.md) was adapted from the upstream example for a read-only weekly summary. The local playbook verified the required columns, found zero missing required cells and zero duplicate week keys, and reproduced the client report’s totals and extrema. The visible PDF requires a Find Skills search and two original skills under the 20-point setup section. It does not name CSV Workbench individually. Copilot invocation evidence is pending. [Verification record](copilot_manual_test.md#ready-made-csv-workbench)

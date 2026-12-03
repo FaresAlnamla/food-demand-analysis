@@ -11,4 +11,10 @@ These cases document expected routing and the procedure for repeating the tests.
 5. Ask Copilot to review the validation logic in a Python source file and the promotion paragraph in the Markdown report. Confirm that the expected scoped rules appear in context and check the response against the data-handling and evidence requirements.
 6. Record the date, VS Code/Copilot versions, harness, observed behavior and evidence in `docs/copilot_manual_test.md`. Adjust the skill description or scope only if a routing test shows a mismatch, then repeat the affected tests.
 
+## Ready-made CSV Workbench checks
+
+- Discovery and direct use. In a fresh Copilot chat, select /csv-workbench. Submit “From the published weekly demand CSV, check the week and total_orders columns for missing cells and duplicate week keys. Report the number of weeks, total orders, mean weekly orders, and the highest and lowest weeks. Use the aggregate only and keep repository files unchanged.” Expect the skill reference, zero missing required cells, zero duplicate week keys, and 145 weeks, 119,557,485 total orders, mean 824,534.38, week 48 highest and week 62 lowest. Record the invocation and result.
+- Automatic routing. Send the same request without the slash command in a new chat. Check the trace for csv-workbench.
+- Unrelated request. In another fresh chat ask “Which Python version does the README recommend?” Check the expanded trace for absence of csv-workbench.
+
 

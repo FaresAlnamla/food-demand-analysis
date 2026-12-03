@@ -4,7 +4,7 @@ Food Demand Analysis is a reproducible decision-support prototype for a meal-del
 
 [GitHub repository](https://github.com/FaresAlnamla/food-demand-analysis)
 
-Start with the [client report](reports/client_report.md), [executed notebook](notebooks/food_demand_analysis.ipynb), or Arabic presentation ([PowerPoint](reports/presentation/food_demand_analysis_ar.pptx) · [PDF](reports/presentation/food_demand_analysis_ar.pdf)).
+Start with the [client report](reports/client_report.md), [Arabic technical report](docs/project_structure_ar.md), [executed notebook](notebooks/food_demand_analysis.ipynb), or Arabic presentation ([PowerPoint](reports/presentation/food_demand_analysis_ar.pptx) · [PDF](reports/presentation/food_demand_analysis_ar.pdf)).
 
 ## Findings
 
@@ -66,7 +66,7 @@ src/           Data, temporal and statistical analysis, forecasting and reportin
 notebooks/     Executed classroom walkthrough
 reports/       Figures, metrics, analytical tables, client report,
                weekly forecast totals and Arabic PPTX/PDF
-docs/          Requirements, audit, evidence and Arabic supporting material
+docs/          Arabic technical report, requirements and Copilot evidence
 scripts/       Notebook execution and presentation generation
 tests/         Data, statistics, forecasting and output checks
 AGENTS.md      Project-wide guidance
@@ -77,6 +77,8 @@ requirements.txt and .gitignore
 ## Copilot and verification
 
 The [project-wide guidance](AGENTS.md) sets the data contract and reporting standards. The [promotion](.github/skills/promotion-effectiveness-analysis/SKILL.md) and [variability](.github/skills/demand-variability-inventory-analysis/SKILL.md) Skills give task-specific analytical procedures. The [data integrity](.github/instructions/data-integrity.instructions.md) and [statistical reporting](.github/instructions/statistical-reporting.instructions.md) Rules apply to scoped files.
+
+[CSV Workbench](.github/skills/csv-workbench/SKILL.md) is a ready-made skill adapted for read-only checks of the published weekly demand CSV. Its example verified the required columns and reconciled 119,557,485 orders across 145 weeks. Live Copilot invocation is pending. [Source and verification](docs/skill_research.md#ready-made-skill-adopted-for-weekly-demand)
 
 See the [Copilot evidence and limitations](docs/copilot_manual_test.md), [tests](tests/), [requirements checklist](docs/requirements_checklist.md), and [final independent audit](docs/final_audit.md). The evidence log separates what screenshots show from operator-reported outcomes. Codex assisted with implementation, testing, documentation and slide production.
 

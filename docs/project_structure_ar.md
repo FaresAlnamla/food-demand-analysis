@@ -162,6 +162,8 @@ flowchart LR
 
 يحتوي [سجل الاختبارات اليدوية](copilot_manual_test.md) على نصوص الطلبات الإنجليزية والأدلة الفعلية. أكد المنفّذ قراءة القاعدتين وتطبيقهما. لقطة الاكتشاف تثبت ظهور ‎`AGENTS.md`‎، ويظل إثبات دخوله في سياق طلب محدد مطلوبًا. أُبلغ عن إجراء Find Skills دون تثبيت أي نتيجة. لا توجد لقطة فعلية لنتيجة البحث.
 
+استعنّا أيضًا بمهارة جاهزة اسمها [CSV Workbench](../.github/skills/csv-workbench/SKILL.md) من أمثلة OpenAI Agents SDK. اخترناها لمراجعة جدول الطلب الأسبوعي المجمّع قبل العرض. تأكّد المثال المحلي من وجود عمودَي الأسبوع والطلبات، ومن اكتمالهما وتفرّد مفاتيح الأسابيع. وأعاد الإجمالي المنشور البالغ 119,557,485 طلبًا عبر 145 أسبوعًا. مهارتا العروض والتذبذب المخصصتان تحددان طريقتَي التحليل، وتضيف CSV Workbench فحصًا مستقلًا لجدول النتائج. أضفناها بعد تجهيز البيانات الأصلية، وتبقى فحوص الدمج والتنظيف من تنفيذ Python. توثيق استدعائها من Copilot ما زال معلقًا. [سجل التحقق](copilot_manual_test.md#ready-made-csv-workbench)
+
 **العروض، الطلب المرتبط.** “Compare email, homepage, and combined promotions within the same center-meal pairs. Report uplift, a suitable statistical test, effect size, confidence interval, and limitations. Use existing repository results without modifying any files.” أكد المنفّذ الاستدعاء، وتؤيد اللقطة مضمون المقارنة. [الاستجابة](evidence/04.1-promotion-skill-relevant.jpg)
 
 **العروض، الطلب غير المرتبط.** “Explain how to create a Python virtual environment and install the project requirements. Do not execute commands or modify files.” إجابة الإعداد ظاهرة، والحكم مؤقت حتى يتاح أثر الخطوات كاملًا.
