@@ -31,22 +31,23 @@ def prepare(source: Path, destination: Path) -> list[str]:
             if is_chart or re.fullmatch(r"ppt/(?:slides/slide|notesSlides/notesSlide)\d+\.xml", item.filename):
                 document = etree.fromstring(data)
                 for paragraph in document.xpath(".//a:p", namespaces=NS):
-                    if not ARABIC.search("".join(paragraph.xpath(".//a:t/text()", namespaces=NS))):
-                        continue
-                    properties = paragraph.find(f"{{{A}}}pPr")
-                    if properties is None:
-                        properties = etree.Element(f"{{{A}}}pPr")
-                        paragraph.insert(0, properties)
-                    properties.set("rtl", "1")
-                    if not properties.get("algn"):
-                        properties.set("algn", "r")
+                    arabic = ARABIC.search("".join(paragraph.xpath(".//a:t/text()", namespaces=NS)))
+                    if arabic:
+                        properties = paragraph.find(f"{{{A}}}pPr")
+                        if properties is None:
+                            properties = etree.Element(f"{{{A}}}pPr")
+                            paragraph.insert(0, properties)
+                        properties.set("rtl", "1")
+                        if not properties.get("algn"):
+                            properties.set("algn", "r")
                     if not is_chart:
                         for run in paragraph.findall(f"{{{A}}}r"):
                             style = run.find(f"{{{A}}}rPr")
                             if style is None:
                                 style = etree.Element(f"{{{A}}}rPr")
                                 run.insert(0, style)
-                            style.set("lang", "ar-SA")
+                            if arabic:
+                                style.set("lang", "ar-PS")
                             for tag in ("latin", "cs"):
                                 font = style.find(f"{{{A}}}{tag}")
                                 if font is None:
@@ -58,7 +59,9 @@ def prepare(source: Path, destination: Path) -> list[str]:
                                         style.append(font)
                                     else:
                                         following.addprevious(font)
-                                font.set("typeface", "Arial")
+                                font.set("typeface", "Dubai")
+                for font in document.xpath(".//a:latin | .//a:cs", namespaces=NS):
+                    font.set("typeface", "Dubai")
                 if is_chart and document.find(f".//{{{C}}}lineChart") is not None:
                     for axis in document.findall(f".//{{{C}}}catAx"):
                         if axis.find(f"{{{C}}}tickLblSkip") is None:

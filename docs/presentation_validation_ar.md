@@ -1,13 +1,14 @@
 # Arabic Presentation Verification
 
-- The [editable Arabic PowerPoint](../reports/presentation/food_demand_analysis_ar.pptx) and [PDF](../reports/presentation/food_demand_analysis_ar.pdf) contain 27 widescreen slides, including four appendix slides.
-- Visually reviewed all 27 slides from the PowerPoint export. The public PowerPoint preserves the verified slide, chart, image and workbook contents and removes speaker notes and personal document properties. The public PDF preserves all page content and retains only the document title as descriptive metadata.
-- Microsoft PowerPoint 16.0 opened and exported the sanitized deck. The visible Arabic text and nine native charts remain editable. The original edit check saved and reopened edits to text and chart objects on a disposable copy. The three Copilot screenshots in the deck are public evidence. The notebook excerpts come from executed cells.
-- The nine chart datasets match the weekly rolling series, meal concentration, center averages, matched promotion comparisons, discount bands, variability, detrended autocorrelation, relative 52-week medians and six final-holdout MAEs. The training, validation and future week ranges match the model metrics.
+The [editable Arabic PowerPoint](../reports/presentation/food_demand_analysis_ar.pptx) and [PDF](../reports/presentation/food_demand_analysis_ar.pdf) contain 23 main slides and four appendix slides. The redesign opens with the purchasing decision, presents the verified executive figures, and shows how a purchasing team could use the week 146 prediction of 634,145 orders across 3,240 records.
+
+- All 27 slides were rendered from the native PowerPoint export and visually reviewed for Arabic shaping, reading direction, chart labels and layout. The deck uses Dubai typography. The PDF retains the native export's page content and holds only its title as descriptive metadata.
+- PowerPoint 16.0 opened and exported the redesigned deck. An edit check on a disposable copy changed slide text, a chart object and a native series label. All changes survived save and reopen. The public deck contains no speaker notes.
+- The nine native chart datasets match the prior verified charts, including the temporal series and six final-holdout model results. The source data, analytical methods and verified outputs are unchanged.
+- The three photographs are AI-generated project illustrations of meal preparation, ingredients and dispatch. The Copilot evidence comes from the existing public screenshots. The notebook examples are excerpts from executed cells.
+- The final automated suite passed all 46 tests. The classroom presentation remains pending.
 
 | Artifact | SHA-256 |
 |---|---|
-| Arabic PPTX | `fffdbcd3b76b6ceef84e1f5eac1291c27e7d854466bc190075527674f9130050` |
-| Arabic PDF | `e49c8238bef0d735e1200f5e9404b38a916674b9870b51420a480bd7497de1c1` |
-
-The representative edit check covered slide text and chart objects. The classroom presentation remains a separate deliverable.
+| Arabic PowerPoint | `d454a40a2d9daeed77efc906a989d99362b868bde46a2652276de55d2975580a` |
+| Arabic PDF | `c6c5b38c2bd07b461c9a0514a7103373645bade2fca51f17b887d8d3518b96f4` |
